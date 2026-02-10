@@ -1,4 +1,4 @@
-# Estrutura correta do módulo (padrão recomendado)
+# Estrutura Base
 
 Breve exemplo de como contruir um módulo customizado e utilizável no python.
 
@@ -145,7 +145,7 @@ from nat_utils import media
 print(media([1, 2, 3]))
 ```
 
-# 5.Documentação oficial — Empacotamento Python moderno
+# 5.Documentação oficial
 
 | Link | O que é | Para que usar |
 | --- | --- | --- |
