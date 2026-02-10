@@ -1,0 +1,21 @@
+# Define COMO o pacote é construído
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+
+# Metadados do pacote
+[project]
+name = "nat_utils"
+version = "0.0.1"
+description = "Utilitários Python compartilhados"
+readme = "README.md"
+requires-python = ">=3.9"
+
+
+# Informações do autor
+authors = [
+  { name="Nack", email="emailcontato@email.com.br" }
+]
+
+dependencies = []
