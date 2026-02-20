@@ -1,3 +1,5 @@
+**Nota:** Este exemplo foi usado para criar um modulo customizado para utilizar no Microsoft Fabric.
+
 # Estrutura Base
 
 Breve exemplo de como contruir um módulo customizado e utilizável no python.
